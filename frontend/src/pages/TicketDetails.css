@@ -1,0 +1,151 @@
+.ticket-details-page {
+  display: grid;
+  gap: 1rem;
+  max-width: 70rem;
+  margin-inline: auto;
+}
+
+.ticket-details-back {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  justify-self: start;
+  color: var(--primary);
+  font-size: .9rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.ticket-details-back:hover {
+  text-decoration: underline;
+}
+
+.ticket-details-card {
+  min-width: 0;
+  padding: clamp(1rem, 4vw, 1.75rem);
+  border: 1px solid var(--border);
+  border-radius: .75rem;
+  background: var(--panel);
+  color: var(--muted);
+  box-shadow: 0 2px 6px rgb(20 34 56 / 6%);
+  overflow-wrap: anywhere;
+}
+
+.ticket-details-card h2,
+.ticket-details-card h3 {
+  margin: 0 0 .45rem;
+  color: var(--sidebar);
+}
+
+.ticket-details-card h2 {
+  font-size: clamp(1.15rem, 3vw, 1.65rem);
+  letter-spacing: -.02em;
+}
+
+.ticket-details-card h3 {
+  font-size: 1rem;
+}
+
+.ticket-details-heading,
+.ticket-details-actions,
+.ticket-details-badges,
+.ticket-details-feedback {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem;
+}
+
+.ticket-details-heading {
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem 1.5rem;
+}
+
+.ticket-details-heading > div:first-child {
+  flex: 1 1 19rem;
+  min-width: 0;
+}
+
+.ticket-details-actions,
+.ticket-details-badges,
+.ticket-details-feedback {
+  align-items: center;
+}
+
+.ticket-details-description {
+  margin-top: 1.4rem;
+  padding-block: 1.1rem;
+  border-block: 1px solid var(--border);
+}
+
+.ticket-details-description p {
+  white-space: pre-wrap;
+}
+
+.ticket-details-metadata {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 1.5rem;
+  margin: 1.1rem 0 0;
+}
+
+.ticket-details-metadata dt {
+  color: var(--muted);
+  font-size: .85rem;
+  font-weight: 650;
+}
+
+.ticket-details-metadata dd {
+  margin: .2rem 0 0;
+  color: var(--sidebar);
+}
+
+.ticket-details-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .4rem;
+  min-height: 2.75rem;
+  padding: .5rem .85rem;
+  border: 1px solid var(--border);
+  border-radius: .5rem;
+  background: var(--panel);
+  color: var(--primary);
+  font-size: .875rem;
+  font-weight: 650;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.ticket-details-button:hover {
+  background: #eff6ff;
+}
+
+.ticket-details-button--primary {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: #fff;
+}
+
+.ticket-details-button--primary:hover {
+  background: #1d4ed8;
+}
+
+.ticket-details-button--danger {
+  color: #991b1b;
+}
+
+.ticket-details-button--danger:hover {
+  background: #fef2f2;
+}
+
+.ticket-details-button:disabled {
+  opacity: .7;
+  cursor: wait;
+}
+
+@media (max-width: 40rem) {
+  .ticket-details-metadata {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

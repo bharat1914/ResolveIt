@@ -1,0 +1,13 @@
+.edit-ticket-feedback {
+  display: grid;
+  justify-items: start;
+  gap: .65rem;
+  color: var(--muted);
+}
+
+.edit-ticket-feedback h2 {
+  margin: 0;
+  color: var(--sidebar);
+  font-size: 1.2rem;
+  letter-spacing: -.015em;
+}
